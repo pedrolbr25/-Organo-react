@@ -12,6 +12,15 @@ const aoNovoColaboradorAdicionar = (colaborador) => {
     <div className="App">
       <Banner />
       <Formulario aoColaboradorCadastrado={colaborador => aoNovoColaboradorAdicionar(colaborador)} />
+
+      {times.map(time => <time 
+       key={time.nome}
+       nome={time.nome}
+       corPrimaria={time.corPrimaria}
+       corSecundaria={time.corSecundaria}
+       colaboradores={colaboradores.filter(colaborador => colaborador.time === time.nome)}
+     />)} 
+     
     </div>
   );
 }

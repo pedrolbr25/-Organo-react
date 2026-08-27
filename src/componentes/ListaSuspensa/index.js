@@ -5,7 +5,9 @@ const ListaSuspensa = (props) => {
         <div className="lista-suspensa">
             <label>{props.label}</label>
             <select 
-            onchange={evento => props.aoAlterado(evento.target.value)} required={props.required}>{props.itens.map(item => <option key={item}>{item}</option>)}
+            onchange={evento => props.aoAlterado(evento.target.value)} required={props.required} value={props.valor}>
+                <option value=""></option>
+                {props.itens.map(item => <option key={item}>{item}</option>)}
             </select>
         </div>
     )

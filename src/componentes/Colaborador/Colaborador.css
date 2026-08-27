@@ -1,0 +1,38 @@
+.colaborador{
+    width: 280px;
+}
+
+.colaborador .cabecalho{
+    background-color: white;
+    border-radius: 10px 10px 0 0;
+}
+
+.colabborador img{
+    width: 100%;
+    border-radius: 50%;
+    position: relative;
+    bottom: -50px;
+}
+
+.colaborador .rodape{
+    background-color: white;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.08);
+    border-radius: 0 0 10px 10px;
+    padding-top: 20px;
+    padding-bottom:40px;
+}
+
+.colabborador .rodape h4{
+    font-size: 18px;
+    margin-bottom: 8px;
+    line-height: 22px;
+    color: #212121;
+    padding: 0 16px;
+}
+
+.colabborador .rodape h5{
+    font-size: 18px;
+    line-height: 22px;
+    color: #212121;
+    padding: 0 16px;
+}
