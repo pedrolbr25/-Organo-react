@@ -1,0 +1,16 @@
+.botao {
+    background-color:#6778f8;
+    border-radius: 10px;
+    font-size:18px;
+    font-weight:700px;
+    padding:32px;
+    border:none;
+    cursor:pointer;
+    color:white;
+    margin:32px 0;
+}
+
+.botao{
+    color: #95ffd4;
+
+}
